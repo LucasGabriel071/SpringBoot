@@ -1,0 +1,52 @@
+[
+{
+"id": 1,
+"titulo": "Desenvolvedor(a) Front-End Angular",
+"empresa": "TechCorp Inovação",
+"localizacao": "Remoto",
+"salario": "R$ 6.000 - R$ 9.000",
+"descricao": "Trabalhar no desenvolvimento e manutenção de aplicações web utilizando Angular 17+ e TypeScript. Requer experiência com RxJS e NgRx. Você será peça chave na evolução dos nossos produtos. Ambiente colaborativo e focado em alta performance.",
+"tipo": "CLT",
+"publicadoEm": "2025-09-20"
+},
+{
+"id": 2,
+"titulo": "Analista de Dados Júnior",
+"empresa": "Data Insights S/A",
+"localizacao": "São Paulo, SP",
+"salario": "R$ 3.500 - R$ 5.000",
+"descricao": "Análise de grandes volumes de dados, criação e manutenção de dashboards (Power BI/Tableau) e suporte à equipe de BI. Conhecimento em SQL e Python é um diferencial. Oferecemos treinamento contínuo e plano de carreira acelerado.",
+"tipo": "PJ",
+"publicadoEm": "2025-09-22"
+},
+{
+"id": 3,
+"titulo": "Engenheiro(a) de Software Pleno - Backend (Java/Spring)",
+"empresa": "FutureCode Systems",
+"localizacao": "Curitiba, PR (Híbrido)",
+"salario": "R$ 8.000 - R$ 12.000",
+"descricao": "Desenvolvimento de APIs RESTful escaláveis com Spring Boot e Java 21+. Experiência com arquitetura de microserviços, filas (Kafka) e AWS. Foco em performance e segurança. Venha trabalhar com tecnologias de ponta!",
+"tipo": "CLT",
+"publicadoEm": "2025-09-25"
+},
+{
+"id": 4,
+"titulo": "Designer UX/UI Sênior",
+"empresa": "Creative Minds Studio",
+"localizacao": "Rio de Janeiro, RJ",
+"salario": "R$ 7.500 - R$ 11.000",
+"descricao": "Liderar o processo de design para novos produtos, desde a pesquisa de usuário até a prototipagem de alta fidelidade no Figma. É essencial ter um portfólio robusto e experiência com design system.",
+"tipo": "CLT",
+"publicadoEm": "2025-09-18"
+},
+{
+"id": 5,
+"titulo": "Estágio em Marketing Digital",
+"empresa": "Growth Hub",
+"localizacao": "Belo Horizonte, MG",
+"salario": "R$ 1.800 - R$ 2.200",
+"descricao": "Auxiliar na criação de conteúdo para redes sociais, gestão de campanhas de e-mail marketing e análise de métricas. Conhecimento básico em Google Analytics é desejável.",
+"tipo": "Estágio",
+"publicadoEm": "2025-09-26"
+}
+]

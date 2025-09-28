@@ -1,0 +1,27 @@
+/* Estilo customizado para o tema */
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f7f9fc; /* Cor de fundo suave */
+}
+.header-bg {
+    background-color: #3b82f6; /* Azul primário */
+    background: linear-gradient(135deg, #1d4ed8 0%, #3b82f6 100%);
+}
+.card-shadow {
+    /* Sombra mais suave para os cards */
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+}
+/* Efeito de hover suave nos cards para melhorar a interação (UX) */
+.vacancy-card {
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+.vacancy-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 15px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.04);
+}
+.btn-primary {
+    transition: background-color 0.2s;
+}
+.btn-primary:hover {
+    background-color: #1e40af; /* Azul mais escuro no hover */
+}
